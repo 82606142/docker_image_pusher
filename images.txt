@@ -1,6 +1,6 @@
 # weknora
-wechatopenai/weknora-app:v0.9.1
-# wechatopenai/weknora-ui:v0.9.1
-# wechatopenai/weknora-docreader:v0.9.1
-# wechatopenai/weknora-sandbox:v0.9.1
+# wechatopenai/weknora-app:v0.9.1
+wechatopenai/weknora-ui:v0.9.1
+wechatopenai/weknora-docreader:v0.9.1
+wechatopenai/weknora-sandbox:v0.9.1
 
